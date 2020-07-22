@@ -3,6 +3,8 @@ Grade: 125 from 100.
 
 Written on MacOS
 ***
+### Rules
+![](https://github.com/LanitaJ/Libft21/blob/master/Screen%20Shot%202019-02-15%20at%2011.08.27.png)
 ### Installation
 In the root of your repo, run this command:
 
