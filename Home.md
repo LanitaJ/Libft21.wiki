@@ -1,12 +1,24 @@
 ### Libft
-Grade: 125 from 100. 
+Grade: 125 from 100.
+
+Written on MacOS
 ***
 ### Installation
 In the root of your repo, run this command:
 
 `git clone https://github.com/LanitaJ/Libft21.git libft `
 ### Usage
-`gcc your_programm.c libft.a`
+1.in your_program.c write `#include "libft/libft.h"`
+
+2.cd libft
+
+3.make
+
+4.cd ..
+
+5.`gcc your_program.c libft/libft.a`
+
+6.Enjoy :)
 
 
 First project in "School 21". Libft is library of functions on C language.
