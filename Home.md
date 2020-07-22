@@ -2,10 +2,12 @@
 Grade: 125 from 100. 
 ***
 ### Installation
+In the root of your repo, run this command:
 
+`git clone https://github.com/LanitaJ/Libft21.git libft `
 ### Usage
-1.
-2. 
+`gcc your_programm.c libft.a`
+
 
 First project in "School 21". Libft is library of functions on C language.
 
